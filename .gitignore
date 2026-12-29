@@ -1,0 +1,14 @@
+*.lnk
+*.pdb
+*.exe
+冲刺时长.txt
+settings.json
+bin/
+obj/
+.vs/
+后台版源码/界面测试.png
+后台版源码/后台验证.png
+Thumbs.db
+Desktop.ini
+
+package-v2.3/

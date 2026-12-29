@@ -1,0 +1,16 @@
+{
+  "window_size": [500, 900],
+  "dash_time": 30,
+  "endless_mode": [120, 816],
+  "world_competition": [315, 828],
+  "friend_competition": [185, 832],
+  "gold_field": [138, 509],
+  "attack_match": [275, 830],
+  "re_match": [410, 635],
+  "crash_x": [414, 423],
+  "claim_chest": [250, 750],
+  "continue": [250, 780],
+  "back": [426, 849],
+  "move_before": [248, 685],
+  "move_after": [222, 687]
+}
